@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Retrieve Employees - EMS</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #243f50, #617e83);
+        }
+
+        .navbar {
+            background: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #20b486;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            color: #333;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 500px;
+            margin: 90px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 20px #00000030;
+        }
+
+        h2 {
+            color: #20a77e;
+            margin-bottom: 20px;
+        }
+
+        p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            background: #20b486;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #15966d;
+        }
+
+        .back {
+            display: block;
+            margin-top: 20px;
+            color: #20a77e;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">EMS <span>PORTAL</span></div>
+        <a href="index.html">Home</a>
+    </nav>
+
+    <div class="container">
+
+        <h2>Retrieve Employee Details</h2>
+
+        <p>
+            Retrieve all employee information stored
+            in the Employee Management System database.
+        </p>
+
+        <form action="Retrive" method="get">
+            <button type="submit">Retrieve Employees</button>
+        </form>
+
+        <a href="index.html" class="back">Back to Home</a>
+
+    </div>
+
+    <footer>
+        Employee Management System
+    </footer>
+
+</body>
+</html>
